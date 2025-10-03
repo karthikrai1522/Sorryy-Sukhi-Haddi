@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cute Apology Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffeaff 0%, #c3edff 100%);
+      font-family: 'Poppins', sans-serif;
+      margin: 0; padding: 0;
+    }
+    .container {
+      max-width: 360px;
+      margin: 80px auto 0 auto;
+      background: white;
+      border-radius: 40px;
+      box-shadow: 0 12px 28px rgba(220,50,110,0.17);
+      padding: 36px 30px;
+      text-align: center;
+    }
+    .heart-box {
+      background: #fff0f6;
+      border-radius: 28px;
+      box-shadow: 0 6px 18px rgba(255,100,140,0.12);
+      padding: 30px 24px;
+      position: relative;
+      margin-bottom: 24px;
+    }
+    .reveal-btn {
+      background: linear-gradient(90deg, #ffabc2, #a8e5f0);
+      color: #fff;
+      font-size: 20px;
+      border: none;
+      border-radius: 20px;
+      padding: 18px 44px;
+      cursor: pointer;
+      margin-top: 20px;
+      box-shadow: 0 6px 20px rgba(255,110,150,0.22);
+      transition: background 0.3s;
+      font-weight: 600;
+    }
+    .reveal-btn:hover {
+      background: linear-gradient(90deg, #ff8eb6, #70d7e3);
+    }
+    .letter-message {
+      display: none;
+      margin-top: 22px;
+      padding: 22px;
+      background: #fff7f9;
+      border-radius: 22px;
+      border: 2.5px dashed #ffc4d6;
+      font-size: 18px;
+      color: #8b3a50;
+      line-height: 1.5;
+      font-weight: 500;
+      white-space: pre-line;
+      animation: fadein 0.9s ease-in;
+      user-select: text;
+    }
+    @keyframes fadein {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .maaf-text {
+      margin-top: 38px;
+      font-size: 22px;
+      color: #f25c7a;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: #ffeaf0;
+      padding: 12px 20px;
+      border-radius: 24px;
+      box-shadow: 0 6px 16px rgba(241,100,140,0.15);
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="heart-box">
+      <p style="font-size:22px; font-weight:600;">Sorryy❤️</p>
+      <button class="reveal-btn" onclick="showMessage()">message</button>
+      <div class="letter-message" id="apologyMessage">
+        sorryy, Sukhi Haddi pls maaf krdo<br/>
+        abse main kuch nhi krunga jisne tumhe bure lage<br/>
+        wapis aa jao main apni galtiya maan rha hun<br/>
+        ye message isliye hai ki main tumhe bina nhi re pa rha hun<br/>
+        bas last time moka de kr dekho pakka kuch nhi krunga<br/>
+        jisse tumhe bura lage or unblock krdo pls Instagram<br/>
+        user dekh kr sirf rona aata hai km se km unblock krdo<br/>
+        or meri life me wapis aa jao<br/>
+        ek tumhe to thi jo mujhe samjhe thi pls wapis a jao<br/>
+        pls last time a jao tumhe sath din phir mujhe gujarna hai<br/><br/>
+        .<br/>
+        .<br/>
+        Tumhara -
+      </div>
+    </div>
+    <div class="maaf-text">maaf krdo sukhi haddi</div>
+  </div>
+  <script>
+    function showMessage() {
+      document.getElementById('apologyMessage').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
